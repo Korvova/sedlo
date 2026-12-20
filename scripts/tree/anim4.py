@@ -1,7 +1,7 @@
 # blender -b: assembly film + "what can be adjusted"; stills and thumbnails. args: scratch, mode (stills | a-b | list of frames)
 import bpy, bmesh, sys, json, math, os
 from mathutils import Vector, Matrix
-A=sys.argv[sys.argv.index('--')+1:]; S,MODE=A[0],A[1]; D=S+'/v6/r6/'; O=S+'/media3/'; ST=json.load(open(O+'steps.json',encoding='utf-8')); FT=json.load(open(O+'features.json',encoding='utf-8')); B=json.load(open(D+'bolts.json')); CA=json.load(open(D+'cantle.json')); FPS=24; NS=len(ST)
+A=sys.argv[sys.argv.index('--')+1:]; S,MODE=A[0],A[1]; D=S+'/v6/r7/'; O=S+'/media3/'; ST=json.load(open(O+'steps.json',encoding='utf-8')); FT=json.load(open(O+'features.json',encoding='utf-8')); B=json.load(open(D+'bolts.json')); CA=json.load(open(D+'cantle.json')); FPS=24; NS=len(ST)
 bpy.ops.wm.read_factory_settings(use_empty=True); sc=bpy.context.scene; sc.render.engine='BLENDER_WORKBENCH'; sh=sc.display.shading; sh.light='STUDIO'; sh.color_type='MATERIAL'; sh.show_cavity=True; sh.cavity_type='BOTH'; sh.show_object_outline=True; sh.object_outline_color=(.10,.12,.15); sc.display.render_aa='8'; sc.render.film_transparent=True; sc.view_settings.view_transform='Standard'; i=sc.render.image_settings; i.file_format='PNG'; i.color_mode='RGBA'; i.compression=30
 def mat(n,c): m=bpy.data.materials.new(n); m.diffuse_color=(*c,1); m.roughness=.6; return m
 PL=mat('dark',(.24,.31,.41)); P2=mat('light',(.46,.56,.68)); SH=mat('shop',(.95,.42,.07)); BO=mat('bolt',(.62,.63,.65)); CUT=mat('cut',(.80,.16,.12)); HI=mat('accent',(.20,.55,.50)); LIGHT={'107_mid','281_inserts','594_cantle_sides','117_points','301_seat_splice','302_spacers_top','303_spacers_bottom'}; SHOP={'401_strip','402_plates','403_angles','404_backing'}; obs=[]
