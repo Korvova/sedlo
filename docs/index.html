@@ -3,7 +3,7 @@
 <title>Седло Джексон Вилли</title>
 <meta name="description" content="Прототип выездкового седла: печатный ленчик со стальными полосами и мягкий верх из TPU. 3D-модель в разрезах.">
 <link rel="icon" href="data:,"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alumni+Sans:wght@800;900&family=Golos+Text:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><link rel="preload" as="image" href="img/celikom.webp"><link rel="preload" as="script" href="model-0.js?v=2212n">
+<link href="https://fonts.googleapis.com/css2?family=Alumni+Sans:wght@800;900&family=Golos+Text:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><link rel="preload" as="image" href="img/celikom.webp"><link rel="preload" as="script" href="model-0.js?v=2212q">
 <style>
 *{box-sizing:border-box;min-width:0}html{background:#0b1012}
 body{margin:0;background:#0b1012;color:#15181c;font:17px/1.5 "Golos Text",system-ui,sans-serif;overflow-x:clip;--ink:#15181c;--btn:#15181c;--on:#fff}
@@ -39,48 +39,54 @@ input[type=range]::-webkit-slider-thumb{appearance:none;width:30px;height:30px;m
 .s>div{width:auto;margin:0 20px;justify-content:flex-end;gap:14px;padding:0 0 26px}.s{min-height:165vh}
 .tag{font-size:13px}.tag[data-x=soft],.tag[data-s=wave][data-p]{display:none}.shot{height:118vw;min-height:0;max-height:86vh}.open{height:auto;max-height:none;display:block}.open img{position:static;height:82vw;object-position:28% 50%;display:block}.open h1{margin:0;padding:14px 20px 34px;font-size:22vw}.duo{grid-template-columns:minmax(0,1fr)}.duo img{height:118vw}.tri div{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-right:-20px}.tri .wide{aspect-ratio:4/3}.tri div img{flex:0 0 74vw;scroll-snap-align:start}ul{gap:6px}#ves h2{font-size:12.5vw}#ves p:not(.big):not(.note){display:none}#ves .note{font-size:12.5px;line-height:1.35}}
 @media(max-width:820px) and (max-height:700px){li.x{display:none}}
+#fr,#ar{position:fixed;z-index:1;pointer-events:none;opacity:0;transition:opacity .25s}#fr{border:3px solid #c4221c}#ar{inset:0;width:100%;height:100%;z-index:2}#ar path{fill:none;stroke:#c4221c;stroke-width:3}#fr.on,#ar.on{opacity:1}.feed #fr,.feed #ar{position:absolute}.feed #fr{border-width:2px}.feed #ar path{stroke-width:2}
+.st{display:none}
+.feed{background:#fff}.feed #gl{position:fixed;left:-9999px;inset:auto;visibility:hidden}
+.feed .st{display:block;position:relative;margin:0;width:100%;height:104vw;max-height:88svh;overflow:hidden;pointer-events:auto;touch-action:pan-y}.feed .st canvas{display:block;width:100%;height:100%}
+.feed .s{min-height:0!important;color:var(--ink);padding:0 0 44px}.feed .s>div{position:static;min-height:0;width:auto;margin:0 20px;padding:6px 0 0;justify-content:flex-start;gap:16px}
+.feed #night{--ink:#fff;background:#0b1012}.feed .tag{position:absolute}.feed #ves p:not(.big):not(.note){display:block}.feed #ves .note{font-size:15px;line-height:1.5}.feed li.x{display:list-item}
 </style></head>
-<body data-scene="hero">
-<canvas id="gl" aria-label="Трёхмерная модель седла, её можно вращать"></canvas><div id="wait">Загружаю 3D-модель…</div>
+<body data-scene="hero"><script>if(matchMedia("(max-width:820px),(max-height:520px)").matches)document.body.classList.add("feed")</script>
+<canvas id="gl" aria-label="Трёхмерная модель седла, её можно вращать"></canvas><div id="fr"></div><svg id="ar" aria-hidden="true"><path/></svg><div id="wait">Загружаю 3D-модель…</div>
 <main>
 <header class="shot open"><img src="img/celikom.webp" alt="Вороная лошадь целиком под седлом Джексон Вилли, вид сбоку"><h1>Седло <br>Джексон <br>Вилли</h1></header>
 
-<section class="s" id="hero"><div><h2>Вот оно целиком</h2><p>Жёсткий каркас, сталь внутри и мягкий верх из TPU. Весь пластик печатается на домашнем принтере. Покрутите седло.</p><p class="note">Кадр с лошадью нарисовал ИИ по этой 3D-модели.</p></div></section>
+<section class="s" id="hero"><figure class="st"></figure><div><h2>Вот оно целиком</h2><p>Жёсткий каркас, сталь внутри и мягкий верх из TPU. Весь пластик печатается на домашнем принтере. Покрутите седло.</p><p class="note">Кадр с лошадью нарисовал ИИ по этой 3D-модели.</p></div></section>
 
-<section class="s" id="long"><div><h2>Разрез поперёк</h2><ul><li><b>Кожа с сотами.</b> Тонкий TPU, по которому не скользишь.</li><li><b>Две губки.</b> Верхняя мягче, нижняя плотнее.</li><li><b>Пластина и ленчик.</b> Держат форму под всадником.</li><li><b>Подушки.</b> Мягкий TPU с пустотами, он ложится на спину лошади.</li></ul>
+<section class="s" id="long"><figure class="st"></figure><div><h2>Разрез поперёк</h2><ul><li><b>Кожа с сотами.</b> Тонкий TPU, по которому не скользишь.</li><li><b>Две губки.</b> Верхняя мягче, нижняя плотнее.</li><li><b>Пластина и ленчик.</b> Держат форму под всадником.</li><li><b>Подушки.</b> Мягкий TPU с пустотами, он ложится на спину лошади.</li></ul>
 <label for="long-r"><span>Двигайте разрез</span><input id="long-r" type="range" min="60" max="400" step="1" value="250" data-u="long"></label><p class="note">Рисунок пустот показан крупнее, чем в печати.</p></div></section>
 
 <figure class="shot"><img src="img/spina.webp" alt="Спина гнедой лошади без седла в утреннем свете" loading="lazy" style="object-position:50% 40%"><figcaption>Всё начинается со спины</figcaption></figure>
 
-<section class="s" id="cross"><div><h2>Позвоночник свободен</h2><p>Подушки ложатся по бокам, на мышцы. Между ними канал около 10 см, он идёт по всей длине седла. Так задумано, чтобы вес не давил на позвонки.</p>
+<section class="s" id="cross"><figure class="st"></figure><div><h2>Позвоночник свободен</h2><p>Подушки ложатся по бокам, на мышцы. Между ними канал около 10 см, он идёт по всей длине седла. Так задумано, чтобы вес не давил на позвонки.</p>
 <label for="cross-r"><span>Пройдите седло насквозь</span><input id="cross-r" type="range" min="20" max="400" step="1" value="232" data-u="cross"></label><p class="note">Спина лошади показана схемой.</p></div></section>
 
-<section class="s" id="tree"><div><h2>Ленчик, который подстраивается</h2><p>Это скелет седла. Спереди стальная дуга, вдоль сидят стальные полосы, они здесь оранжевые.</p>
+<section class="s" id="tree"><figure class="st"></figure><div><h2>Ленчик, который подстраивается</h2><p>Это скелет седла. Спереди стальная дуга, вдоль сидят стальные полосы, они здесь оранжевые.</p>
 <label for="curve"><span>Изгиб задней луки <output id="curve-o">0 мм</output></span><input id="curve" type="range" min="-7" max="7" step="1" value="0" data-u="curve"></label>
 <div><p style="font-weight:500;margin-bottom:10px">Размер сиденья, дюймы</p><div class="sizes"><button data-len="-12.7" aria-pressed="false">17</button><button data-len="0" aria-pressed="true">17,5</button><button data-len="12.7" aria-pressed="false">18</button><button data-len="25.4" aria-pressed="false">18,5</button></div></div>
 <p class="note">Изгиб меняется винтами. Для другой длины ставят другое сиденье и полосы.</p></div></section>
 
-<section class="s" id="bend"><div><h2>Гнётся, как резина</h2><p>Крылья из мягкого TPU изгибаются и ложатся по боку лошади.</p><p>Губка сиденья проседает под всадником, а каркас под ней держит форму. Нажмите на сиденье.</p>
+<section class="s" id="bend"><figure class="st"></figure><div><h2>Гнётся, как резина</h2><p>Крылья из мягкого TPU изгибаются и ложатся по боку лошади.</p><p>Губка сиденья проседает под всадником, а каркас под ней держит форму. Нажмите на сиденье.</p>
 <label for="bend-r"><span>Согнуть крылья</span><input id="bend-r" type="range" min="0" max="1.6" step="0.01" value="1" data-u="bend"></label></div></section>
 
-<section class="s" id="foam"><div><h2>Давишь, и оно пружинит</h2><p>Внутри губки не сплошной пластик, а тонкие волны с пустотами. Сверху они реже и мягче, снизу вдвое чаще и плотнее.</p><p>Нажали, верх сжался. Отпустили, он расправился.</p>
+<section class="s" id="foam"><figure class="st"></figure><div><h2>Давишь, и оно пружинит</h2><p>Внутри губки не сплошной пластик, а тонкие волны с пустотами. Сверху они реже и мягче, снизу вдвое чаще и плотнее.</p><p>Нажали, верх сжался. Отпустили, он расправился.</p>
 <label for="foam-r"><span>Надавить самому</span><input id="foam-r" type="range" min="0" max="110" step="1" value="0" data-u="foam"></label><p class="note">Кусок губки показан крупно, это схема.</p></div></section>
 
-<section class="s" id="ves"><div><h2>Губка под вес всадника</h2><p>Форма та же, меняется одно число в слайсере: заполнение верхней губки.</p>
+<section class="s" id="ves"><figure class="st"></figure><div><h2>Губка под вес всадника</h2><p>Форма та же, меняется одно число в слайсере: заполнение верхней губки.</p>
 <label for="ves-r"><span>Вес всадника <output id="ves-r-o">70 кг</output></span><input id="ves-r" type="range" min="40" max="120" step="5" value="70" data-u="ves"></label>
 <p class="big"><b id="ves-p">12 %</b><span>верхняя губка, TPU 95A</span></p><p class="note">Это расчёт, точность примерно ±30 %. Считаем, что всадник сидит на 300 см², а в самом нагруженном месте давит вдвое сильнее среднего. Перед печатью сожмите пробные кубики.</p></div></section>
 
-<section class="s" id="wave"><div><h2>Куда уходит толчок от шага</h2><p>Лошадь ступает, и толчок волной идёт вверх. Сначала его встречают подушки, потом ленчик и две губки.</p><p>Рядом губка в разрезе. Снизу удар быстрый и резкий. TPU сминается, и к пояснице всадника уходит слабая медленная волна.</p><p class="note">Это схема, движение преувеличено. Насколько слабее становится толчок, ещё не измеряли.</p></div></section>
+<section class="s" id="wave"><figure class="st"></figure><div><h2>Куда уходит толчок от шага</h2><p>Лошадь ступает, и толчок волной идёт вверх. Сначала его встречают подушки, потом ленчик и две губки.</p><p>Справа губка в разрезе, крупно. Снизу удар быстрый и резкий. Стенки из TPU сминаются, и к пояснице всадника уходит слабая медленная волна.</p><p class="note">Это схема, движение преувеличено. Насколько слабее становится толчок, ещё не измеряли.</p></div></section>
 
 <section class="duo"><img src="img/vsadnica.webp" alt="Всадница на вороной лошади в сумерках, на нагруднике и сапоге светятся вставки" loading="lazy"><div><h2>Для тех, кто едет в сумерках</h2><p>Тёмную лошадь на тёмной дороге почти не видно. Поэтому свет фар здесь возвращает само седло.</p></div></section>
 
 <figure class="shot"><img src="img/doroga.webp" alt="Всадница на вороной лошади ночью у лесной дороги, вставки светятся в свете фар" loading="lazy" style="object-position:66% 50%"><figcaption>Лес, дорога, свет фар</figcaption></figure>
 
-<section class="s" id="night"><div><h2>Видно ночью</h2><p>Сзади красная светоотражающая ткань, спереди белая. Свет фары возвращается к водителю.</p><p>Ведите по экрану, это фара.</p></div></section>
+<section class="s" id="night"><figure class="st"></figure><div><h2>Видно ночью</h2><p>Сзади красная светоотражающая ткань, спереди белая. Свет фары возвращается к водителю.</p><p>Ведите по экрану, это фара.</p></div></section>
 
 <section class="tri"><h2>Каким я его вижу</h2><img class="wide" src="img/loshad.webp" alt="Вороная лошадь под седлом в туманном лесу" loading="lazy"><div><img src="img/speredi.webp" alt="Всадница спереди" loading="lazy"><img src="img/sboku.webp" alt="Всадница сбоку" loading="lazy"><img src="img/szadi.webp" alt="Всадница сзади, светятся красные вставки седла" loading="lazy"></div><p>Картинки с лошадью нарисовал ИИ, это идея. На живую лошадь седло ещё не надевали.</p></section>
 
-<section class="s" id="end"><div><h2>Пока это прототип</h2><p>Седло придумано, начерчено и собрано на модели. Дальше печать, стенд с грузами и доводка.</p>
+<section class="s" id="end"><figure class="st"></figure><div><h2>Пока это прототип</h2><p>Седло придумано, начерчено и собрано на модели. Дальше печать, стенд с грузами и доводка.</p>
 <p class="stop">Прочность ещё не испытана. Садиться на прототип и надевать его на лошадь нельзя.</p></div></section>
 </main>
 <div class="tag" data-s="foam" data-f="-150,190,120"><span>Мягкий слой, 10 %</span></div>
@@ -88,9 +94,9 @@ input[type=range]::-webkit-slider-thumb{appearance:none;width:30px;height:30px;m
 <div class="tag" data-s="ves" data-f="-150,190,120"><span>Верхняя губка</span></div>
 <div class="tag" data-s="ves" data-f="-150,45,120"><span>Нижняя губка, 20 %</span></div>
 <div class="tag" data-s="wave" data-p="232,-60,-190"><span>Толчок от шага</span></div>
-<div class="tag" data-s="wave" data-p="232,-60,88"><span>Две губки</span></div>
-<div class="tag" data-s="wave" data-i="-60,-23,132"><span>Быстрый удар</span></div>
-<div class="tag" data-s="wave" data-i="-60,252,132"><span>Медленно и слабо</span></div>
+<div class="tag" data-s="wave" data-p="232,-60,88"><span>Губки</span></div>
+<div class="tag" data-s="wave" data-i="-128,-22,132"><span>Быстрый удар</span></div>
+<div class="tag" data-s="wave" data-i="-128,252,132"><span>Медленно и слабо</span></div>
 <div class="tag" data-s="wave" data-p="250,0,330"><span>Поясница</span></div>
 <div class="tag" data-s="cross" data-p="232,0,-22"><span>Канал</span></div>
 <div class="tag" data-s="cross" data-p="232,0,-112"><span>Позвоночник</span></div>
@@ -98,5 +104,5 @@ input[type=range]::-webkit-slider-thumb{appearance:none;width:30px;height:30px;m
 <div class="tag" data-s="tree" data-p="38,128,-22"><span>Стальная дуга</span></div>
 <div class="tag" data-s="tree" data-p="345,-52,14"><span>Полоса вдоль</span></div>
 <div class="tag" data-s="tree" data-p="425,-90,110"><span>Задняя лука</span></div>
-<script src="app.js?v=2212n"></script>
+<script src="app.js?v=2212q"></script>
 </body></html>
