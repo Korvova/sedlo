@@ -2,7 +2,7 @@
 
 **[Скачать для Anycubic Kobra X: sedlo-kobra-x.zip](https://github.com/Korvova/sedlo/raw/main/download/sedlo-kobra-x.zip)**
 
-Готовые проекты с настройками печати, две инструкции, ролик печати и сборки ленчика. Начните с файла «Прочти.txt».
+Готовые проекты с настройками печати, две инструкции, ролик печати и сборки ленчика, [ролик «Этапы сборки»](https://github.com/Korvova/sedlo/raw/main/download/etapy-sborki.mp4). Начните с файла «Прочти.txt».
 
 Для других принтеров:
 

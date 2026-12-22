@@ -2,7 +2,7 @@
 
 **Скачать всё для печати одним архивом: [sedlo.zip](https://github.com/Korvova/sedlo/raw/main/download/sedlo.zip)** (ленчик и седло: ролик с озвучкой, две инструкции, ролик сборки ленчика, файлы 3MF и STL).
 
-**Для принтера Anycubic Kobra X: [sedlo-kobra-x.zip](https://github.com/Korvova/sedlo/raw/main/download/sedlo-kobra-x.zip)** (готовые проекты с настройками, две инструкции, ролик печати и сборки ленчика).
+**Для принтера Anycubic Kobra X: [sedlo-kobra-x.zip](https://github.com/Korvova/sedlo/raw/main/download/sedlo-kobra-x.zip)** (готовые проекты с настройками, две инструкции, ролик печати и сборки ленчика, [ролик «Этапы сборки»](https://github.com/Korvova/sedlo/raw/main/download/etapy-sborki.mp4)).
 
 3D-модель ленчика (каркаса) выездкового седла, восстановленная по чертежам патентных заявок GB2636177A и GB2630993A.
 
