@@ -4,6 +4,8 @@
 
 Готовые проекты с настройками печати, две инструкции, ролик печати и сборки ленчика, [ролик «Этапы сборки»](https://github.com/Korvova/sedlo/raw/main/download/etapy-sborki.mp4). Начните с файла «Прочти.txt».
 
+Только седло из TPU, без ленчика: **[sedlo-tpu-kobra-x.zip](https://github.com/Korvova/sedlo/raw/main/sedlo-tpu-kobra-x/sedlo-tpu-kobra-x.zip)**
+
 Для других принтеров:
 
 **[Скачать архив sedlo.zip](https://github.com/Korvova/sedlo/raw/main/download/sedlo.zip)**

@@ -37,6 +37,8 @@
 
 ## Седло поверх ленчика
 
+**Только седло для Anycubic Kobra X: [sedlo-tpu-kobra-x.zip](https://github.com/Korvova/sedlo/raw/main/sedlo-tpu-kobra-x/sedlo-tpu-kobra-x.zip)**, те же файлы по отдельности в папке [`sedlo-tpu-kobra-x/`](sedlo-tpu-kobra-x/).
+
 ![Сзади](saddle/zad.png)
 
 Седло v8 целиком собрано из печатных деталей и проверено на модели ленчика. `saddle/saddle-v8.blend` для просмотра в Blender, `saddle-kit/` для печати и шитья.
