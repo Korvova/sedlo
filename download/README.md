@@ -2,11 +2,12 @@
 
 Версия от 22 декабря 2026. Скачанное раньше не смешивайте с этими файлами: новые детали к старым не подходят. Готов размер сиденья 17.5.
 
-**[Скачать для Anycubic Kobra X: sedlo-kobra-x.zip](https://github.com/Korvova/sedlo/raw/main/download/sedlo-kobra-x.zip)**
+**Для принтера Anycubic Kobra X, по порядку:**
 
-Готовые проекты с настройками печати, две инструкции и ролики. Ролики, в том числе [«Этапы сборки»](https://github.com/Korvova/sedlo/raw/main/download/etapy-sborki.mp4), сняты по прежней версии, порядок сборки берите из инструкций. Начните с файла «Прочти.txt».
+1. **[Ленчик: lenchik-kobra-x.zip](https://github.com/Korvova/sedlo/raw/main/lenchik-kobra-x/lenchik-kobra-x.zip)**: файлы для печати и инструкция по ленчику.
+2. **[Седло: sedlo-tpu-kobra-x.zip](https://github.com/Korvova/sedlo/raw/main/sedlo-tpu-kobra-x/sedlo-tpu-kobra-x.zip)**: файлы для печати, инструкция по седлу и [ролик сборки седла](https://github.com/Korvova/sedlo/raw/main/sedlo-tpu-kobra-x/Ролик-сборка-седла.mp4).
 
-Только седло из TPU, без ленчика: **[sedlo-tpu-kobra-x.zip](https://github.com/Korvova/sedlo/raw/main/sedlo-tpu-kobra-x/sedlo-tpu-kobra-x.zip)**
+В каждом архиве начните с файла «Прочти.txt». То же одним архивом: [sedlo-kobra-x.zip](https://github.com/Korvova/sedlo/raw/main/download/sedlo-kobra-x.zip). Ролики сборки ленчика сняты по прежней версии, порядок берите из инструкции.
 
 Для других принтеров:
 
