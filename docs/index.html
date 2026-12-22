@@ -3,7 +3,7 @@
 <title>Седло Джексон Вилли</title>
 <meta name="description" content="Прототип выездкового седла: печатный ленчик со стальными полосами и мягкий верх из TPU. 3D-модель в разрезах.">
 <link rel="icon" href="data:,"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alumni+Sans:wght@800;900&family=Golos+Text:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><link rel="preload" as="image" href="img/celikom.webp"><link rel="preload" as="script" href="model-0.js?v=2212r">
+<link href="https://fonts.googleapis.com/css2?family=Alumni+Sans:wght@800;900&family=Golos+Text:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><link rel="preload" as="image" href="img/celikom.webp"><link rel="preload" as="script" href="model-0.js?v=2212t">
 <style>
 *{box-sizing:border-box;min-width:0}html{background:#0b1012}
 body{margin:0;background:#0b1012;color:#15181c;font:17px/1.5 "Golos Text",system-ui,sans-serif;overflow-x:clip;--ink:#15181c;--btn:#15181c;--on:#fff}
@@ -46,6 +46,9 @@ input[type=range]::-webkit-slider-thumb{appearance:none;width:30px;height:30px;m
 .feed .st{display:block;position:relative;margin:0;width:100%;height:104vw;max-height:88svh;overflow:hidden;pointer-events:auto;touch-action:pan-y}.feed .st canvas{display:block;width:100%;height:100%}
 .feed .s{min-height:0!important;color:var(--ink);padding:0 0 44px}.feed .s>div{position:static;min-height:0;width:auto;margin:0 20px;padding:6px 0 0;justify-content:flex-start;gap:16px}
 .feed #night{--ink:#fff;background:#0b1012}.feed .tag{position:absolute}.feed #ves p:not(.big):not(.note){display:block}.feed #ves .note{font-size:15px;line-height:1.5}.feed li.x{display:list-item}
+.feed .tag[data-s=cross] span{padding:2px 6px}
+/* телефон: управление сразу под моделью, над заголовком */
+.feed .s>div>label,.feed .s>div>.sizes,.feed .s>div>.ctl{order:-2}.feed .s>div>.big{order:-1;margin-bottom:6px}.feed .s label{max-width:none;gap:2px}.feed input[type=range]{touch-action:pan-y}.feed .s>div>h2{margin-top:6px}
 .feedw{background:#fff}.feedw #gl{position:fixed;left:-9999px;inset:auto;visibility:hidden}
 .feedw .s{--h:clamp(560px,100svh,60vw);min-height:var(--h)!important;display:grid;align-items:center;color:var(--ink);overflow:hidden}
 .feedw .s>div{position:relative;z-index:2;min-height:0;padding:40px 0}
@@ -69,7 +72,7 @@ input[type=range]::-webkit-slider-thumb{appearance:none;width:30px;height:30px;m
 
 <section class="s" id="tree"><figure class="st"></figure><div><h2>Ленчик, который подстраивается</h2><p>Это скелет седла. Спереди стальная дуга, вдоль сидят стальные полосы, они здесь оранжевые.</p>
 <label for="curve"><span>Изгиб задней луки <output id="curve-o">0 мм</output></span><input id="curve" type="range" min="-7" max="7" step="1" value="0" data-u="curve"></label>
-<div><p style="font-weight:500;margin-bottom:10px">Размер сиденья, дюймы</p><div class="sizes"><button data-len="-12.7" aria-pressed="false">17</button><button data-len="0" aria-pressed="true">17,5</button><button data-len="12.7" aria-pressed="false">18</button><button data-len="25.4" aria-pressed="false">18,5</button></div></div>
+<div class="ctl"><p style="font-weight:500;margin-bottom:10px">Размер сиденья, дюймы</p><div class="sizes"><button data-len="-12.7" aria-pressed="false">17</button><button data-len="0" aria-pressed="true">17,5</button><button data-len="12.7" aria-pressed="false">18</button><button data-len="25.4" aria-pressed="false">18,5</button></div></div>
 <p class="note">Изгиб меняется винтами. Для другой длины ставят другое сиденье и полосы.</p></div></section>
 
 <section class="s" id="bend"><figure class="st"></figure><div><h2>Гнётся, как резина</h2><p>Крылья из мягкого TPU изгибаются и ложатся по боку лошади.</p><p>Губка сиденья проседает под всадником, а каркас под ней держит форму. Нажмите на сиденье.</p>
@@ -103,11 +106,11 @@ input[type=range]::-webkit-slider-thumb{appearance:none;width:30px;height:30px;m
 <div class="tag" data-s="wave" data-i="0,-14,132"><span>Быстрый удар</span></div>
 <div class="tag" data-s="wave" data-i="0,257,132"><span>Медленно и слабо</span></div>
 <div class="tag" data-s="wave" data-p="250,0,330"><span>Поясница</span></div>
-<div class="tag" data-s="cross" data-p="232,0,-22"><span>Канал</span></div>
+<div class="tag" data-s="cross" data-p="232,0,-22" data-l="1"><span>Канал</span></div>
 <div class="tag" data-s="cross" data-p="232,0,-112"><span>Позвоночник</span></div>
 <div class="tag" data-s="cross" data-p="232,-110,-35"><span>Подушка</span></div>
 <div class="tag" data-s="tree" data-p="38,128,-22"><span>Стальная дуга</span></div>
 <div class="tag" data-s="tree" data-p="345,-52,14"><span>Полоса вдоль</span></div>
 <div class="tag" data-s="tree" data-p="425,-90,110"><span>Задняя лука</span></div>
-<script src="app.js?v=2212r"></script>
+<script src="app.js?v=2212t"></script>
 </body></html>
