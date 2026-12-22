@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Седло Джексон Вилли</title>
+<meta name="description" content="Прототип выездкового седла: печатный ленчик со стальными полосами и мягкий верх из TPU. 3D-модель в разрезах.">
+<link rel="icon" href="data:,"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alumni+Sans:wght@800;900&family=Golos+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}html{background:#0b1012}
+body{margin:0;background:#0b1012;color:#15181c;font:17px/1.5 "Golos Text",system-ui,sans-serif;overflow-x:clip;--ink:#15181c;--btn:#15181c;--on:#fff}
+body[data-scene=hero],body[data-scene=end],body[data-scene=night]{--ink:#fff;--btn:#fff;--on:#15181c}
+#gl{position:fixed;inset:0;width:100%;height:100%;height:100lvh;touch-action:pan-y;cursor:grab;display:block}.grab #gl{cursor:grabbing}
+h1,h2{font-family:"Alumni Sans","Arial Narrow",Impact,sans-serif;font-weight:900;line-height:.86;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(84px,14.5vw,236px)}h2{font-size:clamp(52px,6.4vw,104px)}
+p{margin:0;max-width:44ch}
+.s{position:relative;min-height:150vh;pointer-events:none;color:var(--ink);transition:color .35s}
+.s>div{position:sticky;top:0;min-height:100vh;min-height:100svh;width:min(44vw,600px);margin-left:max(5vw,20px);display:flex;flex-direction:column;justify-content:center;gap:22px;padding:40px 0}
+#hero{min-height:160vh}#end{min-height:100vh}
+.s a,.s input,.s button,.s label{pointer-events:auto}
+ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;max-width:46ch}li b{font-weight:700}
+label{display:grid;gap:8px;font-weight:500;max-width:400px}label span{display:flex;justify-content:space-between;gap:12px}
+input[type=range]{appearance:none;width:100%;height:44px;margin:0;background:none;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:4px;background:var(--btn)}input[type=range]::-moz-range-track{height:4px;background:var(--btn)}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:30px;height:30px;margin-top:-13px;border-radius:50%;background:var(--btn);border:0}input[type=range]::-moz-range-thumb{width:30px;height:30px;border-radius:50%;background:var(--btn);border:0}
+.sizes{display:flex;gap:8px;flex-wrap:wrap}button{font:700 17px "Golos Text",system-ui,sans-serif;min-height:46px;padding:0 18px;border:2px solid var(--btn);background:none;color:var(--ink);cursor:pointer}button[aria-pressed=true]{background:var(--btn);color:var(--on)}
+:focus-visible{outline:3px solid #1b6fe0;outline-offset:3px}
+.tag{position:fixed;left:0;top:0;z-index:2;pointer-events:none;opacity:0;transition:opacity .25s;color:var(--ink);font-weight:700;font-size:15px;line-height:1.15}.tag.on{opacity:1}
+.tag::before{content:"";position:absolute;left:-5px;top:-5px;width:10px;height:10px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 3px #fff}
+.tag span{position:absolute;left:14px;top:-11px;background:#fff;color:#15181c;padding:4px 8px;white-space:nowrap}.tag.flip span{left:auto;right:14px}
+.shot,.duo,.tri{position:relative;z-index:3;margin:0;background:#0b1012;color:#fff}
+.shot{height:min(92vh,64vw);min-height:460px;overflow:hidden;display:flex;align-items:flex-end}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.open{height:100vh;height:100svh}.open h1{position:relative;padding:0 max(5vw,20px) 4.5vh;font-size:clamp(64px,11.4vw,190px);text-shadow:0 0 40px #0b1012aa}
+.shot figcaption{position:relative;padding:0 max(5vw,20px) 5vh;font:900 clamp(44px,6.6vw,112px)/.88 "Alumni Sans","Arial Narrow",Impact,sans-serif;text-wrap:balance;max-width:8em;text-shadow:0 0 30px #0b1012}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.duo img{width:100%;height:min(100vh,68vw);object-fit:cover;object-position:50% 20%;display:block}.duo div{padding:40px max(5vw,20px);display:grid;gap:22px}
+.tri{padding:9vh max(5vw,20px);display:grid;gap:28px}.tri div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.tri img{width:100%;aspect-ratio:3/5;object-fit:cover;display:block}.tri p{font-size:15px;max-width:60ch}
+.note{font-size:15px}.stop{border:2px solid #fff;padding:14px 16px;font-weight:500;max-width:46ch}
+.clean .shot,.clean .duo,.clean .tri,.clean main,.clean .tag{visibility:hidden}#wait{position:fixed;right:24px;bottom:20px;color:#fff;z-index:4;font-size:15px}
+@media(max-width:820px){body{font-size:16px}h1{font-size:clamp(76px,25vw,150px)}h2{font-size:clamp(46px,13vw,76px)}
+.s>div{width:auto;margin:0 20px;justify-content:flex-end;gap:14px;padding:0 0 26px}.s{min-height:165vh}
+.tag{font-size:13px}.tag[data-x=soft]{display:none}.shot{height:118vw;min-height:0;max-height:86vh}.open{height:100svh;max-height:none}.duo{grid-template-columns:minmax(0,1fr)}.duo img{height:118vw}.tri div{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-right:-20px}.tri img{flex:0 0 74vw;scroll-snap-align:start}ul{gap:6px}}
+@media(max-width:820px) and (max-height:700px){li.x{display:none}}
+</style></head>
+<body data-scene="hero">
+<canvas id="gl" aria-label="Трёхмерная модель седла, её можно вращать"></canvas><div id="wait">Загружаю 3D-модель…</div>
+<main>
+<header class="shot open"><img src="img/loshad.jpg" alt="Вороная лошадь под седлом в туманном лесу" style="object-position:58% 40%"><h1>Седло Джексон Вилли</h1></header>
+
+<section class="s" id="hero"><div><h2>Вот оно целиком</h2><p>Жёсткий каркас, сталь внутри и мягкий верх из TPU. Весь пластик печатается на домашнем принтере. Покрутите седло.</p></div></section>
+
+<section class="s" id="layers"><div><h2>Слой за слоем</h2><p>Верх мягкий, внутри жёстко, снизу снова мягко. Двигайте ползунок, седло соберётся обратно.</p>
+<label for="ex"><span>Собрать и разобрать</span><input id="ex" type="range" min="0" max="1" step="0.01" value="1" data-u="ex"></label></div></section>
+
+<section class="s" id="long"><div><h2>Разрез вдоль</h2><ul><li><b>Кожа с сотами.</b> Тонкий TPU, по которому не скользишь.</li><li><b>Две губки.</b> Верхняя мягче, нижняя плотнее.</li><li><b>Пластина и ленчик.</b> Держат форму под всадником.</li></ul>
+<label for="long-r"><span>Двигайте разрез</span><input id="long-r" type="range" min="-90" max="60" step="1" value="0" data-u="long"></label></div></section>
+
+<section class="duo"><img src="img/vsadnica.jpg" alt="Всадница на вороной лошади в сумерках, на нагруднике и сапоге светятся вставки" loading="lazy"><div><h2>Для тех, кто едет в сумерках</h2><p>Тёмную лошадь на тёмной дороге почти не видно. Поэтому свет фар здесь возвращает само седло.</p></div></section>
+
+<section class="s" id="cross"><div><h2>Позвоночник свободен</h2><p>Подушки ложатся по бокам, на мышцы. Между ними канал около 10 см, он идёт по всей длине седла. Так задумано, чтобы вес не давил на позвонки.</p>
+<label for="cross-r"><span>Пройдите седло насквозь</span><input id="cross-r" type="range" min="20" max="400" step="1" value="232" data-u="cross"></label><p class="note">Спина лошади показана схемой.</p></div></section>
+
+<section class="s" id="tree"><div><h2>Ленчик, который подстраивается</h2><p>Это скелет седла. Спереди стальная дуга, вдоль сидят стальные полосы, они здесь оранжевые.</p>
+<label for="curve"><span>Изгиб задней луки <output id="curve-o">0 мм</output></span><input id="curve" type="range" min="-7" max="7" step="1" value="0" data-u="curve"></label>
+<div><p style="font-weight:500;margin-bottom:10px">Размер сиденья, дюймы</p><div class="sizes"><button data-len="-12.7" aria-pressed="false">17</button><button data-len="0" aria-pressed="true">17,5</button><button data-len="12.7" aria-pressed="false">18</button><button data-len="25.4" aria-pressed="false">18,5</button></div></div>
+<p class="note">Изгиб меняется винтами. Для другой длины ставится другое сиденье.</p></div></section>
+
+<section class="s" id="bend"><div><h2>Гнётся, как резина</h2><p>Крылья из мягкого TPU изгибаются и ложатся по боку лошади.</p><p>Губка сиденья проседает под всадником, а каркас под ней держит форму. Нажмите на сиденье.</p>
+<label for="bend-r"><span>Согнуть крылья</span><input id="bend-r" type="range" min="0" max="1.6" step="0.01" value="1" data-u="bend"></label></div></section>
+
+<figure class="shot"><img src="img/doroga.jpg" alt="Всадница на вороной лошади ночью у лесной дороги, вставки светятся в свете фар" loading="lazy" style="object-position:66% 50%"><figcaption>Лес, дорога, свет фар</figcaption></figure>
+
+<section class="s" id="night"><div><h2>Видно ночью</h2><p>Сзади красная светоотражающая ткань, спереди белая. Свет фары возвращается к водителю.</p><p>Ведите по экрану, это фара.</p></div></section>
+
+<section class="tri"><h2>Каким я его вижу</h2><div><img src="img/speredi.jpg" alt="Всадница спереди" loading="lazy"><img src="img/sboku.jpg" alt="Всадница сбоку" loading="lazy"><img src="img/szadi.jpg" alt="Всадница сзади, светятся красные вставки седла" loading="lazy"></div><p>Картинки с лошадью нарисовал ИИ, это идея. На живую лошадь седло ещё не надевали.</p></section>
+
+<section class="s" id="end"><div><h2>Пока это прототип</h2><p>Седло придумано, начерчено и собрано на модели. Дальше печать, стенд с грузами и доводка.</p>
+<p class="stop">Прочность ещё не испытана. Садиться на прототип и надевать его на лошадь нельзя.</p></div></section>
+</main>
+<div class="tag" data-s="layers" data-x="skin" data-p="340,0,85"><span>Кожа с сотами</span></div>
+<div class="tag" data-s="layers" data-x="soft" data-p="180,40,55"><span>Губка</span></div>
+<div class="tag" data-s="layers" data-x="tree" data-p="250,-60,15"><span>Ленчик</span></div>
+<div class="tag" data-s="layers" data-x="cush" data-p="215,-110,-55"><span>Подушки</span></div>
+<div class="tag" data-s="layers" data-x="cap" data-p="445,60,130"><span>Задняя лука</span></div>
+<div class="tag" data-s="cross" data-p="232,0,-22"><span>Канал</span></div>
+<div class="tag" data-s="cross" data-p="232,0,-112"><span>Позвоночник</span></div>
+<div class="tag" data-s="cross" data-p="232,-110,-35"><span>Подушка</span></div>
+<div class="tag" data-s="tree" data-p="40,-110,15"><span>Стальная дуга</span></div>
+<div class="tag" data-s="tree" data-p="290,-48,16"><span>Полоса вдоль</span></div>
+<div class="tag" data-s="tree" data-p="425,-90,110"><span>Задняя лука</span></div>
+<script src="model.js"></script><script src="app.js"></script>
+</body></html>
